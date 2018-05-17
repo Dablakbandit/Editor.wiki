@@ -1,4 +1,4 @@
-This plugin requires my [Core](https://www.spigotmc.org/resources/core.56780/) 
+This plugin requires my [Core](https://www.spigotmc.org/resources/core.56780/) plugin
 
 1. Download jar and upload to plugins folder
 2. Restart or Reload your server
